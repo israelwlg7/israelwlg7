@@ -98,7 +98,7 @@ print(dev.meu_foco())
 | 🐍 **Python** | Santander Open Academy | 8h | Cód: `OA-2026-0826003113956` |
 | 🐍 **Linguagem de Programação Python - Básico** | Fundação Bradesco | 18h | Cód: `7CF29B0D-3372-422A-AFE1-DEE6EB4DDEE8` |
 | 🌐 **Crie um Site Simples usando HTML, CSS e JavaScript** | Fundação Bradesco | 2h | Cód: `62F27AE6-CF5D-4B5B-A6E6-1F04E4E2C9DE` |
-| 🤖 **Introdução à Inteligência Artificial - Parte Única** | Ocean Brasil | 1h 40m | Concluído (09/206) |
+| 🤖 **Introdução à Inteligência Artificial - Parte Única** | Ocean Brasil | 2h | Concluído (09/206) |
 | 📊 **Excel Instrumental** | SENAC | 20h | Concluído (06/2026) |
 | 📝 **Word Instrumental** | SENAC | 20h | Concluído (06/2026) |
 | 🖥️ **Windows Instrumental** | SENAC | 20h | Concluído (06/2024) |

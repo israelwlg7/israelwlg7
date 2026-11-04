@@ -1,22 +1,23 @@
 <div align="center">
 
-  <!-- BANNER HEADER ANIMADO (Capsule Render - Azul Frio / Dark Navy) -->
+  <!-- BANNER HEADER ANIMADO -->
   <img src="https://capsule-render.vercel.app/api?type=waving&height=260&color=0:0D1117,100:1D4ED8&text=Python%20Developer&fontColor=ffffff&fontSize=55&animation=fadeIn" width="100%" alt="Python Developer Banner" />
 
   <br/><br/>
 
   <!-- DIGITAÇÃO ANIMADA -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desenvolvedor+Python;Formado+pelo+SENAC;Foco+em+Django+%26+CustomTkinter;Projetos+Web+e+Desktop" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desenvolvedor+Python;3%C2%BA+Lugar+SENAC+CAPACITAR+2026;Formado+pelo+SENAC;Foco+em+Django+%26+CustomTkinter;Projetos+Web+e+Desktop" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
-  <!-- BADGES DE STATUS ESTILO NICEZINKS -->
+  <!-- BADGES DE STATUS -->
   <p align="center">
     <img src="https://img.shields.io/badge/PYTHON-MAIN%20LANGUAGE-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Main Language" />
     <img src="https://img.shields.io/badge/DJANGO-FRAMEWORK-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
-    <img src="https://img.shields.io/badge/SENAC-CONCLUÍDO-10B981?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="SENAC" />
+    <img src="https://img.shields.io/badge/SENAC-CONCLU%C3%8DDO-10B981?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="SENAC" />
+    <img src="https://img.shields.io/badge/PREMIADO-3%C2%BA%20LUGAR%20CAPACITAR-F59E0B?style=for-the-badge&logo=trophy&logoColor=white" alt="Premiado 3 Lugar" />
     <img src="https://img.shields.io/badge/DESKTOP-CUSTOMTKINTER-0284C7?style=for-the-badge" alt="CustomTkinter" />
   </p>
 
@@ -32,21 +33,31 @@ class Programador:
         self.nome = "Israel Shalon"
         self.status = "Estudante & Desenvolvedor em evolução contínua"
         self.formacao = "Formação Python & HTML/CSS (SENAC)"
+        self.conquista = "3º Lugar - 6ª Edição SENAC CAPACITAR 2026 (Prêmio R$ 2.000,00)"
         self.linguagem_principal = "Python"
         self.localizacao = "Manaus - AM"
 
     def meu_foco(self):
-        return "Criar sistemas em Python com Django e CustomTkinter!"
+        return "Criar sistemas em Python com Django, interfaces web e soluções práticas!"
 
 dev = Programador()
 print(dev.meu_foco())
 ```
 
-- 🎓 **Perfil:** Estudante do Ensino Médio em Manaus - AM, apaixonado por tecnologia e em constante evolução no desenvolvimento de software.
-- 🏫 **Formação:** Formado nos cursos de **Python** e **HTML & CSS** pelo **SENAC**, com sólida base em lógica de programação, POO e criação de páginas web.
-- 🚀 **Especialidade:** Criação de aplicações web dinâmicas com **Django** e softwares desktop modernos com **CustomTkinter**.
-- 🗄️ **Bancos de Dados:** Modelagem relacional e persistência estruturada com **SQLite**.
+- 🎓 **Perfil:** Estudante do Ensino Médio em Manaus - AM, focado em tecnologia e desenvolvimento de software.
+- 🏆 **Premiação & Reconhecimento:** **3º Lugar na 6ª Edição do SENAC CAPACITAR 2026** (20 e 21 de outubro de 2026), com premiação de mérito técnico no valor de R$ 2.000,00 pelo desenvolvimento e apresentação de projeto prático.
+- 🏫 **Formação:** Formado nos cursos de **Python** (156h) e **HTML & CSS** (36h) pelo **SENAC**, com sólida base em lógica de programação, POO e persistência de dados.
+- 🚀 **Especialidade:** Criação de aplicações web dinâmicas com **Django** e softwares desktop com **CustomTkinter**.
+- 🗄️ **Bancos de Dados:** Modelagem relacional e operações CRUD estruturadas com **SQLite**.
 - 🌐 **Front-End:** Desenvolvimento de interfaces com **HTML5, CSS3 e JavaScript**.
+
+---
+
+### 🏆 Conquistas & Premiações em Destaque
+
+| Evento / Competição | Instituição | Colocação & Reconhecimento | Data |
+| :--- | :--- | :--- | :---: |
+| 🥉 **6ª Edição do SENAC CAPACITAR 2026** | **SENAC AM** | **3º Lugar** — Premiação de R$ 2.000,00 por mérito e desempenho técnico | Outubro/2026 |
 
 ---
 
@@ -98,7 +109,7 @@ print(dev.meu_foco())
 | 🐍 **Python** | Santander Open Academy | 8h | Cód: `OA-2026-0826003113956` |
 | 🐍 **Linguagem de Programação Python - Básico** | Fundação Bradesco | 18h | Cód: `7CF29B0D-3372-422A-AFE1-DEE6EB4DDEE8` |
 | 🌐 **Crie um Site Simples usando HTML, CSS e JavaScript** | Fundação Bradesco | 2h | Cód: `62F27AE6-CF5D-4B5B-A6E6-1F04E4E2C9DE` |
-| 🤖 **Introdução à Inteligência Artificial - Parte Única** | Ocean Brasil | 2h | Concluído (09/206) |
+| 🤖 **Introdução à Inteligência Artificial - Parte Única** | Ocean Brasil | 2h | Concluído (09/2026) |
 | 📊 **Excel Instrumental** | SENAC | 20h | Concluído (06/2026) |
 | 📝 **Word Instrumental** | SENAC | 20h | Concluído (06/2026) |
 | 🖥️ **Windows Instrumental** | SENAC | 20h | Concluído (06/2024) |

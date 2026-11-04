@@ -119,6 +119,10 @@ print(dev.meu_foco())
 ### 📬 Contato
 
 <p align="center">
+    <a href="https://www.linkedin.com/in/israel-shalon-71b457431/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Israel%20Shalon-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  &nbsp;
   <a href="mailto:israelshalon02@gmail.com">
     <img src="https://img.shields.io/badge/Email-israelshalon02%40gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>

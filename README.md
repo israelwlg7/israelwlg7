@@ -58,6 +58,7 @@ print(dev.meu_foco())
 | Evento / Competição | Instituição | Colocação & Reconhecimento | Data |
 | :--- | :--- | :--- | :---: |
 | 🥉 **6ª Edição do SENAC CAPACITAR 2026** | **SENAC AM** | **3º Lugar** — Premiação de R$ 2.000,00 por mérito e desempenho técnico | Outubro/2026 |
+| 📊 **Hackathon de Ciência de Dados — Previsão da Seca do Rio Negro** | **Ocean Brasil** | Participação | — |
 
 ---
 
@@ -103,6 +104,8 @@ print(dev.meu_foco())
 
 | Curso / Certificação | Instituição | Carga Horária | Credencial / Código |
 | :--- | :--- | :---: | :--- |
+| 🧠 **Deep Learning com Python** *(Conceitos e implementações de redes neurais)* | Ocean Brasil | 6h | Concluído (14 e 15/12/2026) |
+| ⚛️ **Front-end com React JS e integração com Back-end** | Alura Brasil *(em parceria com Samsung)* | 4h | Concluído |
 | 🌐 **Html e Css - Criação de Websites** | SENAC | 36h | Concluído (09/2026) |
 | ☁️ **AWS Academy Graduate - Cloud Web Application Builder** | AWS Academy | 12h | [Badge no Credly](https://www.credly.com/go/hypFBK0G) |
 | 🐍 **Formação em Programação Python** *(Algoritmos, GUI & Web)* | SENAC | 156h | Concluído (08/2026) |

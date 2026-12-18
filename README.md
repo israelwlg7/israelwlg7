@@ -7,18 +7,21 @@
 
   <!-- DIGITAÇÃO ANIMADA -->
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desenvolvedor+Python;3%C2%BA+Lugar+SENAC+CAPACITAR+2026;Formado+pelo+SENAC;Foco+em+Django+%26+CustomTkinter;Projetos+Web+e+Desktop" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Desenvolvedor+Python+%26+JavaScript;HTML5%2C+CSS3+%26+No%C3%A7%C3%B5es+de+Java;Uso+Pr%C3%A1tico+de+IA+%26+Deep+Learning;3%C2%BA+Lugar+SENAC+CAPACITAR+2026;Formado+pelo+SENAC" alt="Typing SVG" />
   </a>
 
   <br/><br/>
 
   <!-- BADGES DE STATUS -->
   <p align="center">
-    <img src="https://img.shields.io/badge/PYTHON-MAIN%20LANGUAGE-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python Main Language" />
+    <img src="https://img.shields.io/badge/PYTHON-PRINCIPAL-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+    <img src="https://img.shields.io/badge/JAVASCRIPT-WEB-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+    <img src="https://img.shields.io/badge/HTML5%20%26%20CSS3-FRONT--END-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5 e CSS3" />
+    <img src="https://img.shields.io/badge/JAVA-NO%C3%87%C3%95ES-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+    <img src="https://img.shields.io/badge/IA-USO%20AVAN%C3%87ADO-7C3AED?style=for-the-badge" alt="Inteligência Artificial" />
     <img src="https://img.shields.io/badge/DJANGO-FRAMEWORK-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
     <img src="https://img.shields.io/badge/SENAC-CONCLU%C3%8DDO-10B981?style=for-the-badge&logo=graduation-cap&logoColor=white" alt="SENAC" />
     <img src="https://img.shields.io/badge/PREMIADO-3%C2%BA%20LUGAR%20CAPACITAR-F59E0B?style=for-the-badge&logo=trophy&logoColor=white" alt="Premiado 3 Lugar" />
-    <img src="https://img.shields.io/badge/DESKTOP-CUSTOMTKINTER-0284C7?style=for-the-badge" alt="CustomTkinter" />
   </p>
 
 </div>
@@ -35,10 +38,11 @@ class Programador:
         self.formacao = "Formação Python & HTML/CSS (SENAC)"
         self.conquista = "3º Lugar - 6ª Edição SENAC CAPACITAR 2026 (Prêmio R$ 2.000,00)"
         self.linguagem_principal = "Python"
+        self.stack_atual = ["Python", "JavaScript", "HTML5", "CSS3", "Java (base)", "IA"]
         self.localizacao = "Manaus - AM"
 
     def meu_foco(self):
-        return "Criar sistemas em Python com Django, interfaces web e soluções práticas!"
+        return "Desenvolver com Python, JavaScript, HTML/CSS e uso estratégico de IA!"
 
 dev = Programador()
 print(dev.meu_foco())
@@ -47,9 +51,9 @@ print(dev.meu_foco())
 - 🎓 **Perfil:** Estudante do Ensino Médio em Manaus - AM, focado em tecnologia e desenvolvimento de software.
 - 🏆 **Premiação & Reconhecimento:** **3º Lugar na 6ª Edição do SENAC CAPACITAR 2026** (20 e 21 de outubro de 2026), com premiação de mérito técnico no valor de R$ 2.000,00 pelo desenvolvimento e apresentação de projeto prático.
 - 🏫 **Formação:** Formado nos cursos de **Python** (156h) e **HTML & CSS** (36h) pelo **SENAC**, com sólida base em lógica de programação, POO e persistência de dados.
-- 🚀 **Especialidade:** Criação de aplicações web dinâmicas com **Django** e softwares desktop com **CustomTkinter**.
+- 🚀 **Stack Principal Hoje:** Uso contínuo de **Python**, **JavaScript**, **HTML5**, **CSS3**, noções de **Java** e aplicação prática de **Inteligência Artificial (IA)** no desenvolvimento e em estudos de redes neurais.
+- 💻 **Especialidade:** Desenvolvimento web com **Django** e interfaces modernas em **HTML5, CSS3 e JavaScript**, além de experiência prévia em aplicações desktop com **CustomTkinter**.
 - 🗄️ **Bancos de Dados:** Modelagem relacional e operações CRUD estruturadas com **SQLite**.
-- 🌐 **Front-End:** Desenvolvimento de interfaces com **HTML5, CSS3 e JavaScript**.
 
 ---
 
@@ -64,9 +68,14 @@ print(dev.meu_foco())
 
 ### 🛠️ Tecnologias & Ferramentas
 
-#### Linguagens & Frameworks
+#### Linguagens, Frameworks & IA
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
+  <img src="https://img.shields.io/badge/Java%20(No%C3%A7%C3%B5es)-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
+  <img src="https://img.shields.io/badge/Intelig%C3%AAncia%20Artificial-7C3AED?style=for-the-badge" alt="Inteligência Artificial" />
   <img src="https://img.shields.io/badge/Django-092E20?style=for-the-badge&logo=django&logoColor=white" alt="Django" />
   <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" alt="SQLite" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
@@ -74,11 +83,8 @@ print(dev.meu_foco())
   <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="VS Code" />
 </p>
 
-#### Front-End & Desktop
+#### Outras Tecnologias & Desktop
 <p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" alt="CSS3" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/CustomTkinter-0284C7?style=for-the-badge" alt="CustomTkinter" />
 </p>
 
